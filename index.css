@@ -1,0 +1,19 @@
+h1 {
+  color: blue;
+  background-color: yellow;
+}
+
+h2 {
+  color: red;
+  background-color: gray;
+}
+
+h3 {
+  color: white;
+  background-color: brown;
+}
+
+p {
+  color: black;
+  background-color: magenta;
+}
